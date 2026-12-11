@@ -1,8 +1,9 @@
 import axios from "axios";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { API_URL } from "../config";
 
-const AUTH_API_URL = import.meta.env.VITE_API_URL;
+const AUTH_API_URL = `${API_URL}/api/auth`;
 
 const Login = ({ onLogin }) => {
   const [email, setEmail] = useState("");
