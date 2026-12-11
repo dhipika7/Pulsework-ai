@@ -5,6 +5,10 @@ on:
     branches:
       - main
 
+env:
+  MONGO_URI: mongodb+srv://dhipikak2025cse_db_user:Dhipi%402007@cluster0.pssffuz.mongodb.net/Pulsework-ai
+  JWT_SECRET: pulsework-dev-jwt-secret-change-in-production-9f4c2a8e1b
+
 jobs:
   backend-test:
     runs-on: ubuntu-latest
@@ -15,10 +19,10 @@ jobs:
 
       steps:
         - name: Checking into the repo
-          uses: actions/checkout@v4
+          uses: actions/checkout@v7
 
         - name: Set up node version
-          uses: actions/setup-node@v4
+          uses: actions/setup-node@v7
           with:
             node-version "26"
 
