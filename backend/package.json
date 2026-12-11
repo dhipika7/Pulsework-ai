@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "node --test test/attachments.test.js test/workspacePermissions.test.js && node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand --runTestsByPath src/test/sum.test.js",
-    "dev": "node --watch --env-file=.env src/server.js",
-    "start": "node --env-file=.env src/server.js"
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
   },
   "keywords": [],
   "author": "",
