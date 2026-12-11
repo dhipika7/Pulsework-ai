@@ -2,7 +2,7 @@ import axios from "axios";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-const AUTH_API_URL = "http://localhost:3000/api/auth";
+const AUTH_API_URL = import.meta.env.VITE_API_URL;
 
 const Signup = () => {
   const [name, setName] = useState("");
